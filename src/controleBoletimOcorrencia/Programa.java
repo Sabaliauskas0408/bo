@@ -34,9 +34,8 @@ public class Programa {
             switch (opcao) {
 
                 case 1:
-                    System.out.println(
-                        "Cadastro será implementado na próxima etapa."
-                    );
+                    System.out.println("Abrindo tela de cadastro...");
+                    TelaCadastroBoletim.abrir(gerenciador);
                     break;
 
                 case 2:
@@ -116,9 +115,8 @@ public class Programa {
                     break;
 
                 case 7:
-                    System.out.println(
-                        "Consulta de histórico será implementada."
-                    );
+                    System.out.println("Abrindo tela de histórico...");
+                    TelaHistorico.abrir(gerenciador);
                     break;
 
                 case 0:
@@ -132,7 +130,8 @@ public class Programa {
         } while (opcao != 0);
 
         entrada.close();
-    
+        System.exit(0); // garante que as janelas (Swing) sejam encerradas
+
 	}
 
 

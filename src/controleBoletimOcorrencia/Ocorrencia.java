@@ -95,7 +95,11 @@ public abstract class Ocorrencia implements Exportavel{
 
     public void exibirHistorico() {
         historico.mostrarRegistros();
-        
+
+    }
+
+    public String getHistoricoTexto() {
+        return historico.gerarTexto();
     }
     
     public String mostrarPessoas(ArrayList<Pessoa> lista) {

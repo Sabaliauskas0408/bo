@@ -18,12 +18,17 @@ public class Historico {
 	}
 	
 	public void mostrarRegistros() {
+		System.out.println(gerarTexto());
+	}
+
+	public String gerarTexto() {
 		if(registros.isEmpty()) {
-			System.out.println("Nenhum registro no histórico");
-		} else {
-			for(int i = 0; i < registros.size(); i++) {
-				System.out.println((i+1) + "." + registros.get(i));
-			}
+			return "Nenhum registro no histórico";
 		}
+		String texto = "";
+		for(int i = 0; i < registros.size(); i++) {
+			texto += (i+1) + ". " + registros.get(i) + "\n";
+		}
+		return texto;
 	}
 }
